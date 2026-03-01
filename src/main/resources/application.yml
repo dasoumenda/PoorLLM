@@ -1,0 +1,15 @@
+spring:
+  data:
+    mongodb:
+      database: confluence-ai
+
+ollama:
+  base-url: http://localhost:11434
+  chat-model: mistral
+  embedding-model: mistral
+
+ai:
+  chunk-size: 800
+  chunk-overlap: 100
+  similarity-threshold: 0.7   # cosine similarity threshold (0-1)
+  top-k: 3                     # top 3 chunks per query
